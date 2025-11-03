@@ -3,13 +3,13 @@ from pydantic import BaseModel
 
 app = FastAPI()
 
-# Step 1: Create a Pydantic model (for data validation)
+
 class Todo(BaseModel):
     id: int
     task: str
     completed: bool = False
 
-# Step 2: In-memory database (a Python list for now)
+
 todos = []
 
 # Step 3: Create routes
